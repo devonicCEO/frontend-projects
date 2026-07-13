@@ -4,17 +4,6 @@
 
 [A](#a) | [B](#b) | [C](#c) | [D](#d) | [E](#e) | [F](#f) | [G](#g) | [H](#h) | [I](#i) | [J](#j) | [K](#k) | [L](#l) | [M](#m) | [N](#n) | [O](#o) | [P](#p) | [Q](#q) | [R](#r) | [S](#s) | [T](#t) | [U](#u) | [V](#v) | [W](#w) | [X](#x) | [Y](#y) | [Z](#z)
 
-## F
-
-### Faq Accardion
-
-- [Faq Accordion](faq_accordion/)
-- [Live Demo](https://fp-faq-accordion-1445c.web.app/)
-
-<p align="center">
-    <img src="faq_accordion/preview.jpg" style="max-width: 100%; max-height: 400px; object-fit: contain;" alt="Faq Accordion Single Page">
-</p>
-
 ## R
 
 ### Recipe Single Page
