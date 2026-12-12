@@ -53,3 +53,7 @@ node_modules/
 # Firebase CLI generated files
 .firebase/
 firebase-debug.log
+
+# AI agent files
+.agents/
+skills-lock.json

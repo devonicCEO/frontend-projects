@@ -7,12 +7,12 @@
     },
     {
       "target": "recipe",
-      "public": "Ricepe-Single-Page",
+      "public": "Recipe-Single-Page",
       "ignore": ["firebase.json", "**/.*", "**/node_modules/**"]
     },
     {
       "target": "social",
-      "public": "Social-Links-Profile-Main",
+      "public": "social-links-profile-main",
       "ignore": ["firebase.json", "**/.*", "**/node_modules/**"]
     },
     {

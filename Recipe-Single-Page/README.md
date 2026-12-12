@@ -1,4 +1,4 @@
-# Ricepe Single Page
+# Recipe Single Page
 
 ## English
 

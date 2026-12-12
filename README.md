@@ -1,45 +1,36 @@
 # Frontend Projects
 
-## Alfabe
+Responsive web pages and components built with **HTML, CSS and JavaScript**: mostly [Frontend Mentor](https://www.frontendmentor.io) challenges plus a small multi-page portfolio. Each project lives in its own folder, and most have a live demo on Firebase Hosting.
 
-[A](#a) | [B](#b) | [C](#c) | [D](#d) | [E](#e) | [F](#f) | [G](#g) | [H](#h) | [I](#i) | [J](#j) | [K](#k) | [L](#l) | [M](#m) | [N](#n) | [O](#o) | [P](#p) | [Q](#q) | [R](#r) | [S](#s) | [T](#t) | [U](#u) | [V](#v) | [W](#w) | [X](#x) | [Y](#y) | [Z](#z)
+| Project | Live demo | Stack |
+| --- | --- | --- |
+| [Recipe Single Page](Recipe-Single-Page/) | [Open ↗](https://fp-recipe-single-1445c.web.app/) | HTML, CSS |
+| [Results Summary Component](results-summary-component-main/) | [Open ↗](https://fp-results-summary.web.app/) | HTML, CSS, JS |
+| [Social Links Profile](social-links-profile-main/) | [Open ↗](https://fp-social-links-1445c.web.app/) | HTML, CSS |
+| [Static Portfolio Site](Statik-Portfolio-Site/) | [Open ↗](https://fp-statik-portfolio-1445c.web.app/) | HTML, CSS, JS |
+| [Product Preview Card](Product-Preview-Card-Component/) | – | HTML, CSS |
 
-## R
+## Previews
 
-### Recipe Single Page
+<table>
+  <tr>
+    <td width="50%"><a href="https://fp-recipe-single-1445c.web.app/"><img src="Recipe-Single-Page/preview.jpg" alt="Recipe Single Page"></a><br><sub><b>Recipe Single Page</b></sub></td>
+    <td width="50%"><a href="https://fp-results-summary.web.app/"><img src="results-summary-component-main/preview.jpg" alt="Results Summary Component"></a><br><sub><b>Results Summary Component</b></sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://fp-social-links-1445c.web.app/"><img src="social-links-profile-main/preview.jpg" alt="Social Links Profile"></a><br><sub><b>Social Links Profile</b></sub></td>
+    <td width="50%"><a href="https://fp-statik-portfolio-1445c.web.app/"><img src="Statik-Portfolio-Site/preview.png" alt="Static Portfolio Site"></a><br><sub><b>Static Portfolio Site</b></sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="Product-Preview-Card-Component/"><img src="Product-Preview-Card-Component/design/desktop-preview.jpg" alt="Product Preview Card"></a><br><sub><b>Product Preview Card</b></sub></td>
+    <td width="50%"></td>
+  </tr>
+</table>
 
-- [Recipe Single Page](Ricepe-Single-Page/)
-- [Live Demo](https://fp-recipe-single-1445c.web.app/)
+## Run locally
 
-<p align="center">
-    <img src="Ricepe-Single-Page/preview.jpg" style="max-width: 100%; max-height: 400px; object-fit: contain;" alt="Recipe Single Page">
-</p>
+No build step is needed. Open a project's `index.html` in your browser.
 
-### Result Summary Component
+## License
 
-- [Recipe Single Page](results-summary-component-main/)
-- [Live Demo](https://fp-results-summary.web.app/)
-
-<p align="center">
-    <img src="results-summary-component-main/preview.jpg" style="max-width: 100%; max-height: 400px; object-fit: contain;" alt="Result Summary Component">
-</p>
-
-## S
-
-### Social Links Single Page
-
-- [Social Links Profile Main](social-links-profile-main/)
-- [Live Demo](https://fp-social-links-1445c.web.app/)
-
-<p align="center">
-    <img src="social-links-profile-main/preview.jpg" style="max-width: 100%; max-height: 400px; object-fit: contain;" alt="Social Links Profile Page">
-</p>
-
-### Statik Portfolio Web Site
-
-- [Statik Portfolio Site](Statik-Portfolio-Site/)
-- [Live Demo](https://fp-statik-portfolio-1445c.web.app/)
-
-<p align="center">
-    <img src="Statik-Portfolio-Site/preview.png" style="max-width: 100%; max-height: 400px; object-fit: contain;" alt="Statik Portfolio Web Site">
-</p>
+[MIT](LICENSE)
