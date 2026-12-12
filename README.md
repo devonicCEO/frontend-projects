@@ -8,7 +8,7 @@ Responsive web pages and components built with **HTML, CSS and JavaScript**: mos
 | [Results Summary Component](results-summary-component-main/) | [Open ↗](https://fp-results-summary.web.app/) | HTML, CSS, JS |
 | [Social Links Profile](social-links-profile-main/) | [Open ↗](https://fp-social-links-1445c.web.app/) | HTML, CSS |
 | [Static Portfolio Site](Statik-Portfolio-Site/) | [Open ↗](https://fp-statik-portfolio-1445c.web.app/) | HTML, CSS, JS |
-| [Product Preview Card](Product-Preview-Card-Component/) | – | HTML, CSS |
+| [Product Preview Card](https://github.com/devonicCEO/ui-components/tree/main/cards/Product-Preview-Card-Component) (in ui-components) | – | HTML, CSS |
 
 ## Previews
 
@@ -22,7 +22,7 @@ Responsive web pages and components built with **HTML, CSS and JavaScript**: mos
     <td width="50%"><a href="https://fp-statik-portfolio-1445c.web.app/"><img src="Statik-Portfolio-Site/preview.png" alt="Static Portfolio Site"></a><br><sub><b>Static Portfolio Site</b></sub></td>
   </tr>
   <tr>
-    <td width="50%"><a href="Product-Preview-Card-Component/"><img src="Product-Preview-Card-Component/design/desktop-preview.jpg" alt="Product Preview Card"></a><br><sub><b>Product Preview Card</b></sub></td>
+    <td width="50%"><a href="https://github.com/devonicCEO/ui-components/tree/main/cards/Product-Preview-Card-Component"><img src="https://raw.githubusercontent.com/devonicCEO/ui-components/main/cards/Product-Preview-Card-Component/design/desktop-preview.jpg" alt="Product Preview Card"></a><br><sub><b>Product Preview Card</b></sub></td>
     <td width="50%"></td>
   </tr>
 </table>
